@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "82624511772",
+    "project_id": "flix-by",
+    "storage_bucket": "flix-by.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82624511772:android:2e76a0a1315e4cef5884d9",
+        "android_client_info": {
+          "package_name": "com.betastudio.flixby"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM5KCXs1Hf3fibhNcjdKiiOqLBL3mGgiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82624511772:android:6c6be8d31c25a8835884d9",
+        "android_client_info": {
+          "package_name": "com.betastudio.flixby.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM5KCXs1Hf3fibhNcjdKiiOqLBL3mGgiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82624511772:android:ab15197ae84ae0be5884d9",
+        "android_client_info": {
+          "package_name": "com.beyou.flix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM5KCXs1Hf3fibhNcjdKiiOqLBL3mGgiM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
