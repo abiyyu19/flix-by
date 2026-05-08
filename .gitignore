@@ -114,3 +114,6 @@ app.*.map.json
 # Generated l10n files
 lib/l10n/gen/
 .fvmrc
+lib/firebase/development/firebase_options.dart
+android/app/src/development/google-services.json
+ios/Runner/GoogleService-Info.plist
